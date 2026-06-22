@@ -1,55 +1,78 @@
-# OG Image Studio — Open Graph / Social Image Generator
+# InsightForge — Data Analyst Copilot
 
-A free, no-sign-up tool to **design link-preview images** (the card that shows up
-when you share a link on WhatsApp, LinkedIn, X/Twitter, Facebook or Slack) and
-**copy the matching Open Graph meta tags** to paste into any website.
+A **100% browser-based** Data Analyst Copilot. Drop a **CSV or Excel** file and
+instantly get data-quality analysis, KPIs, charts, business insights, root-cause
+analysis, and ready-to-copy Excel formulas — then export it all as a PDF report.
+
+No backend. No AI APIs. No sign-up. Your data never leaves your browser.
 
 Built for the **Digital Heroes — Custom Software Developer Trial**.
 
-## Why this tool
+🔗 **Live demo:** _add your Vercel URL here_
+📦 **Repo:** https://github.com/Piyushagrawal08/InsightForge
 
-Every page that gets shared needs a good preview card, but most people have no
-quick way to (1) create the 1200×630 image and (2) write the correct
-`og:` / `twitter:` meta tags. Links then show up blank or with an awkward crop and
-lose clicks. This tool does both in one place — entirely in the browser.
+---
 
 ## Features
 
-- **Live canvas preview** that updates as you type
-- **Style presets** (Indigo, Midnight, Sunset, Clean Light, Forest, Editorial, Mono)
-- **Platform sizes** — OG/FB/LinkedIn (1200×630), X (1200×675), Square, Story
-- Custom **title, subtitle, eyebrow, footer**, logo upload, fonts, colors, gradients
-- **Download PNG** at full resolution
-- **Copy ready-to-paste meta tags** (Open Graph + Twitter Card), HTML-escaped
+| Module | What it does |
+|---|---|
+| 🩺 **Data Quality** | Rows, columns, missing values, duplicate rows, type inconsistencies, IQR-based outliers, and a 0–100 quality score |
+| 📈 **KPI Generator** | Auto-detects numeric columns → Sum, Average, Median, Min, Max, Growth %, plus Top Categories & Top Performers |
+| 📊 **Chart Generator** | Auto bar / line / pie charts from the detected metric, category and date columns |
+| 🧠 **Insight Engine** | Rule-based, analyst-style insights (largest contributor, fastest-growing segment, trends, anomalies) |
+| 🔍 **Root Cause Analysis** | Variance decomposition — attributes a metric's change to the categories driving it |
+| 🔣 **Excel Formula Assistant** | Generates SUMIFS, COUNTIFS, AVERAGEIFS, VLOOKUP, XLOOKUP, INDEX/MATCH, IF, IFERROR, UNIQUE with your real column ranges |
+| 📄 **PDF Report** | One-click export of quality + KPIs + charts + insights + root cause + formulas |
 
-Everything runs **client-side** — no backend, no API keys, no cost.
+Plus: modern SaaS UI, responsive layout, light/dark mode, drag-and-drop upload.
 
-## Tech
+## How it works
 
-- [Next.js 14](https://nextjs.org/) (App Router) + TypeScript
-- Tailwind CSS
-- HTML5 `<canvas>` for image rendering
-- Deployed on **Vercel** (free Hobby plan)
+```
+File (CSV/XLSX) → SheetJS parse → type inference → analysis engines → dashboard → PDF
+```
+
+All analysis is **deterministic and rule-based** (no AI), implemented as pure
+functions in `lib/` so the output is predictable and verifiable.
+
+## Tech stack
+
+- **Next.js 14** (App Router) + **TypeScript** + **Tailwind CSS**
+- **SheetJS (xlsx)** — CSV / Excel parsing
+- **Recharts** — charts
+- **jsPDF** + **html2canvas** — PDF export
+- Deploys on **Vercel** free Hobby tier
+
+## Project structure
+
+```
+app/          # Next.js pages, layout, global styles
+components/    # UI: dropzone, theme toggle, footer, dashboard panels
+lib/           # engines: parse, infer, quality, kpi, charts, insights, rca, formulas, report
+public/        # sample-data.csv
+test/          # smoke test for the analysis engines
+```
 
 ## Run locally
 
 ```bash
 npm install
-npm run dev
-# open http://localhost:3000
+npm run dev      # http://localhost:3000
 ```
 
-## Build
+## Build / verify
 
 ```bash
 npm run build
-npm start
+npx tsx test/smoke.ts   # runs every engine against the sample dataset
 ```
 
-## Deploy
+## Deploy on Vercel
 
-Push to a public GitHub repo and import it into Vercel — zero configuration
-needed (framework auto-detected as Next.js).
+1. Push to a public GitHub repo.
+2. Import the repo at [vercel.com](https://vercel.com) — it auto-detects Next.js.
+3. Deploy (free Hobby plan, no configuration needed).
 
 ## Author
 

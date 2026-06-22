@@ -1,0 +1,26 @@
+Date,Region,Product,Category,Revenue,Units
+2024-01-31,North,Widget A,Hardware,12000,120
+2024-01-31,North,Gadget X,Accessories,8000,200
+2024-01-31,South,Widget B,Hardware,9000,90
+2024-01-31,South,Gadget Y,Accessories,7000,175
+2024-01-31,East,Widget A,Hardware,6000,60
+2024-01-31,East,Gadget X,Accessories,5000,125
+2024-01-31,West,Widget B,Hardware,11000,110
+2024-01-31,West,Gadget Y,Accessories,4000,100
+2024-02-29,North,Widget A,Hardware,14000,140
+2024-02-29,North,Gadget X,Accessories,9000,225
+2024-02-29,South,Widget B,Hardware,9500,95
+2024-02-29,South,Gadget Y,Accessories,8000,200
+2024-02-29,East,Widget A,Hardware,6500,65
+2024-02-29,East,Gadget X,Accessories,5200,130
+2024-02-29,West,Widget B,Hardware,11500,115
+2024-02-29,West,Gadget Y,,4200,105
+2024-03-31,North,Widget A,Hardware,15000,150
+2024-03-31,North,Gadget X,Accessories,9500,235
+2024-03-31,South,Widget B,Hardware,6000,60
+2024-03-31,South,Gadget Y,Accessories,5000,125
+2024-03-31,East,Widget A,Hardware,7000,70
+2024-03-31,East,Gadget X,Accessories,5400,135
+2024-03-31,West,Widget B,Hardware,12000,120
+2024-03-31,West,Gadget Y,Accessories,45000,110
+2024-01-31,North,Widget A,Hardware,12000,120

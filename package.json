@@ -1,8 +1,8 @@
 {
-  "name": "og-social-image-generator",
+  "name": "insightforge",
   "version": "1.0.0",
   "private": true,
-  "description": "Open Graph / social share image generator — design link-preview images and copy the meta tags.",
+  "description": "InsightForge — a browser-based Data Analyst Copilot for CSV/Excel files.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,9 +10,13 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
     "next": "^14.2.35",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@types/node": "^20.14.10",
